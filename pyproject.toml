@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ota-update-policy"
+version = "0.1.0"
+description = "Version comparison and an explicit update decision for OTA firmware"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["ota_policy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
